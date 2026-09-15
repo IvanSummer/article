@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>秋 · 夏意欢</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --ink:   #3b3226;
+      --ink-2: #6b5f4d;
+      --accent:#a9762b;
+      --paper: #fdf8ef;
+      --line:  #e6dcc7;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", KaiTi, kaiti, "Songti SC", serif;
+      line-height: 2;
+      padding: 56px 20px 80px;
+    }
+
+    .wrap { max-width: 720px; margin: 0 auto; }
+
+    /* 页眉 */
+    .masthead { text-align: center; margin-bottom: 40px; }
+
+    h1 {
+      font-size: 46px;
+      font-weight: normal;
+      letter-spacing: 12px;
+      text-indent: 12px;
+      color: var(--accent);
+    }
+
+    .divider {
+      width: 120px;
+      height: 1px;
+      background: var(--line);
+      margin: 18px auto;
+      position: relative;
+    }
+    .divider::after {
+      content: "";
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 6px; height: 6px;
+      margin: -3px 0 0 -3px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .sub {
+      font-size: 15px;
+      color: var(--ink-2);
+      letter-spacing: 2px;
+    }
+
+    /* 正文 */
+    article p {
+      font-size: 20px;
+      text-indent: 2em;
+      margin-bottom: 22px;
+      text-align: justify;
+    }
+
+    article p.lead {
+      font-size: 21px;
+      color: var(--ink);
+    }
+
+    /* 落款 */
+    .sign {
+      margin-top: 44px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      text-align: right;
+      font-size: 18px;
+      color: var(--ink-2);
+      line-height: 1.9;
+    }
+    .sign .name { color: var(--accent); }
+
+    /* 返回 */
+    .back {
+      margin-top: 46px;
+      text-align: center;
+      font-size: 17px;
+    }
+    .back a {
+      color: var(--ink-2);
+      text-decoration: none;
+      margin: 0 10px;
+      border-bottom: 1px solid transparent;
+      transition: color .2s, border-color .2s;
+    }
+    .back a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    @media (max-width: 600px) {
+      body { padding: 36px 16px 60px; line-height: 1.9; }
+      h1 { font-size: 34px; letter-spacing: 8px; }
+      article p { font-size: 18px; margin-bottom: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="masthead">
+      <h1>秋</h1>
+      <div class="divider"></div>
+      <div class="sub">夏意欢 · 随笔</div>
+    </div>
+
+    <article>
+      <p class="lead">秋天是什么？是风的季节，是收获的季节，是落叶的季节……以往似乎只能从残缺的影像中捕捉了，可是这个秋天，我不会忘记。</p>
+
+      <p>也就是在这个秋天，我来到了奎光学校。事前我做过一些了解，却也并不多。第一感受就是熟悉又陌生，我小学一年级时在这里开过运动会，中间封住的池塘里还放生过我的小乌龟：这里曾是理工大学的南校区，我对它的印象是深刻的；再往前，我的小学班主任在这片土地上的桂林民师毕业。这片土地是熟悉的，但上面的一切都陌生了。我再度踏进这个校园，幻想着接下来的美好。</p>
+
+      <p>这里的作息是很不一样的，很显然，一开始我没有适应。早上的印象是“几近于断片”，猛地从床上坐起来，眼睛里还弥漫着紫色的斑点，就拉去赶紧吃完饭上学，往往是在后半段嘴里嚼着饭菜来收拾东西。我算过，这个学校一天至少要坐上十个小时，于是我上课又只得反复地挪动我坐硬了的屁股，强扼着打哈欠的情绪，算是听完了一节课。一节又一节，一天统共是十节课，事实上一节课若是能有一半的时间是专注的就已经是了不起的了。吃完饭，又上两节晚课和两节晚自习，算是结束了一天的学习。这时候我才开始生活，回到家的反应是“上了什么课来着？”“老师叫什么名字？”“我作业写没写啊？”，看来是真断片了。在这样的情绪里反复着，看起来周测的成绩没有亏待我，但是当我周五回到家反应就是“啊学期竟然已经度过二十分之一了简直是毫无盼头啊”。</p>
+
+      <p>“兰若生春夏”，那秋天就注定是悲哀的季节吗？我注定彷徨在这中无奈中吗？秋雨在教学楼前飘下，混着外立面一拍就掉的粘土味，织起一道朦朦胧胧的雾墙。夏令营的教官对我们说过，小雨练作风，于是就不要打伞吧！一个儿身轻如燕地穿过这道面纱，甜甜的雨丝轻挑着我的发梢。这时候我想到了《影的告别》，“我将向黑暗里彷徨于无地”“我独自远行”。这秋雨。没有遮住谁的眼，但却分隔出了两个世界：那些嬉笑打闹的，和我，那些心神飘着的。</p>
+
+      <p>但生活究竟是要继续的，不是吗？秋天的风是新的，是催人心神的。我不打起精神来怎对得起这样的好天气呢？我就去体验：体验篮球场上的尘土，体验饭堂里的嘈杂，体验社团课的新颖。于是你就慢慢忘记身上的疲乏，直到回到家在床上一摊：哦，原来我在学校已半天了，沉沉睡去。</p>
+
+      <p>放学的时候我见到了我小学的同学，前些日子还见到了老师。那时候已经没有夕阳了，你不会感到热气还萦绕在你身边，已经是漫漫的长夜。他们骑着车，几近不再认识我了，再见依然是往日的嬉笑，却恍然时代不同了。我自然是四处打听着大家的去向和现状，听了之后只觉真的是“动如参与商”。我不想再说，我只得尊重我自己的选择，我只得尊重时间，相信它会给我带来一切。但没有人陪我等候花开。</p>
+
+      <p>秋天，这样一个迷人的季节，凋零了树叶，却还是有些花儿开的。最近教学楼边的桂花尚没有开放，可我们都在谈论着了，老师也拿它来举例子了。我想，等到我做好了自己，定然有花儿来祝贺吧。我想，我在这里，应该会待到桂花开放吧。这个秋天，是一个落叶的季节，落得别样多；这个秋天，也是一个收获的季节，收获得别样多。秋天的风是干的，是新鲜的，是苍凉的，我在这风里接受着生命的洗礼，洗去了我珍视的以往，却洗亮了我一双清明的眼睛。我用它看向你，看向我的岁岁年年。</p>
+    </article>
+
+    <div class="sign">
+      2026.9.12<br>
+      <span class="name">夏意欢</span><br>
+      于家中
+    </div>
+
+    <div class="back">
+      <a href="article.html">&lt;- 返回「我的文字」</a>
+      <a href="https://ivansummer.github.io/">返回首页 -&gt;</a>
+    </div>
+
+  </div>
+</body>
+</html>
