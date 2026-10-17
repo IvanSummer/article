@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>无题 · 夏意欢</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --ink:   #3b3226;
+      --ink-2: #6b5f4d;
+      --accent:#a9762b;
+      --paper: #fdf8ef;
+      --line:  #e6dcc7;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", KaiTi, kaiti, "Songti SC", serif;
+      line-height: 2;
+      padding: 56px 20px 80px;
+    }
+
+    .wrap { max-width: 720px; margin: 0 auto; }
+
+    /* 页眉 */
+    .masthead { text-align: center; margin-bottom: 40px; }
+
+    h1 {
+      font-size: 46px;
+      font-weight: normal;
+      letter-spacing: 12px;
+      text-indent: 12px;
+      color: var(--accent);
+    }
+
+    .divider {
+      width: 120px;
+      height: 1px;
+      background: var(--line);
+      margin: 18px auto;
+      position: relative;
+    }
+    .divider::after {
+      content: "";
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 6px; height: 6px;
+      margin: -3px 0 0 -3px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .sub {
+      font-size: 15px;
+      color: var(--ink-2);
+      letter-spacing: 2px;
+    }
+
+    /* 正文 */
+    article p {
+      font-size: 20px;
+      text-indent: 2em;
+      margin-bottom: 22px;
+      text-align: justify;
+    }
+
+    article p.lead {
+      font-size: 21px;
+      color: var(--ink);
+    }
+
+    /* 落款 */
+    .sign {
+      margin-top: 44px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      text-align: right;
+      font-size: 18px;
+      color: var(--ink-2);
+      line-height: 1.9;
+    }
+    .sign .name { color: var(--accent); }
+
+    /* 返回 */
+    .back {
+      margin-top: 46px;
+      text-align: center;
+      font-size: 17px;
+    }
+    .back a {
+      color: var(--ink-2);
+      text-decoration: none;
+      margin: 0 10px;
+      border-bottom: 1px solid transparent;
+      transition: color .2s, border-color .2s;
+    }
+    .back a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    @media (max-width: 600px) {
+      body { padding: 36px 16px 60px; line-height: 1.9; }
+      h1 { font-size: 34px; letter-spacing: 8px; }
+      article p { font-size: 18px; margin-bottom: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="masthead">
+      <h1>无题</h1>
+      <div class="divider"></div>
+      <div class="sub">夏意欢 · 随笔</div>
+    </div>
+
+    <article>
+      <p class="lead">写什么？好困，不想坐在电脑前。每一次写作都像从灵魂中萃取些什么，然后永久保存。灵魂是美丽的，我也多次写出肺腑之言，把我最美好的年华记录。但是我现在只想活着，我觉得灵魂里已缺失了很多，再让我写，无异于把自己榨干，吐出的也全然是苦水和愤懑，没有什么爱了。请原谅我。</p>
+
+      <p>我再也不爱任何人，眼里再没有什么烟火。其实常常想牵着谁的手，跪着哭诉我的生命；但是那不是我爱的，那是命运，那是永恒的化身。其实常常想拥抱着谁的身体，闻着呼吸吐纳间缥缈的湿气；但是那不是我爱的，那是我心里的新世界，是我终其一生在告诫自己不能相信的乌托邦。其实常常想凝视着谁的眼睛，从瞳孔里绽放的生命中给我再活一次的勇气；但是那不是我爱的，因为在它的凝视下我不敢再欺骗自己。只要能读到这篇文章的，我想告诉你们，我好想爱你们所有人，但是我没有勇气，我没有力量，而且我知道对这么多人的爱是廉价的，散发它没有什么意义。但是我真的好想。</p>
+
+      <p>对于中学，我不知道它是更纯粹了还是更功利了，我见到的人好少，大家都是相敬如宾的；可是在其他同学看来并非这样。在这里，我“某神”的印象早已深入人心；在小学，哪怕我的成绩考到再高的时候别人也不会忘记我是一个人，我觉得我一直都被看做一个很可爱，很有趣的人。但是在这里，我的可爱和有趣都被一笔划成“成神的代价”“全班唯一正常的男生消失了”。如果这就是正常，我不愿。“有我所不愿的在学校里，有我所不愿的在家里，而你，这个割裂的灵魂，正是我所不愿的。”看来我真是要彷徨于无地了，看来我再也不要一个影子了。“不要凝视着我的背影”，我一直这么说，但是我从来没有做到：我凝视着你们，我希望你们多看我一眼。神龛总是积满灰尘，里面是不会有阳光的。</p>
+
+      <p>这种“不食人间烟火”，我说来好像是被动的，其实很长一段时间里也是我的向往，到了，反而不觉得好。譬如说，我困扰于这个神乎其神的身份，我完全可以去玩，去出格，没有人会不接受我；但是如果你做惯了小白兔，甚至自己都不会允许自己的。只是我先前总是跟优秀的人在一起，跟开放的人在一起，环境达到了微妙的平衡罢了。</p>
+
+      <p>虽然我真的很想爱你们，但是我做不到：以前的人已经走了，现在的人太匆忙，未来的人还没来。我刚刚从钢琴老师那里回来，我觉得决定写这篇文章之后我的琴声都变了，《梁祝》也不必弹成如泣如诉，我就弹成娓娓道来，如此的甜美……虽然他们没有在一起，但同窗多年不是美好的日子吗？虽然我不能用我的真心去爱你们，但我们不是有一段美好的日子吗？不要试图去阻止必然，而是将年华变成故事，真心爱。</p>
+    </article>
+
+    <div class="sign">
+      2026.10.17<br>
+      <span class="name">夏意欢</span>
+    </div>
+
+    <div class="back">
+      <a href="index.html">&lt;- 返回「我的文字」</a>
+      <a href="https://ivansummer.github.io/">返回首页 -&gt;</a>
+    </div>
+
+  </div>
+</body>
+</html>
